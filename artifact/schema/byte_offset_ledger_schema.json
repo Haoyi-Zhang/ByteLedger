@@ -1,0 +1,71 @@
+{
+  "project": "ByteLedger",
+  "schema_version": "byte-offset-ledger-v1",
+  "purpose": "Reviewer-visible schema for byte-ledger evidence rows and disassembler disagreement witnesses.",
+  "row_required": [
+    "artifact_id",
+    "disassembler",
+    "section",
+    "offset",
+    "byte_length",
+    "byte_hex",
+    "mnemonic_family",
+    "operand_shape",
+    "relocation_class",
+    "transcript_digest",
+    "source_line"
+  ],
+  "witness_required": [
+    "case_id",
+    "verdict",
+    "reason",
+    "gnu_row",
+    "llvm_row",
+    "raw_text_diff",
+    "ledger_fields",
+    "reviewer_action"
+  ],
+  "row_fields": {
+    "artifact_id": "Stable packaged object or holdout-pack identifier.",
+    "disassembler": "Producer of this view, normally gnu_objdump or llvm_objdump.",
+    "section": "Binary section containing the instruction bytes.",
+    "offset": "Zero-based byte offset within the section.",
+    "byte_length": "Instruction byte-window length.",
+    "byte_hex": "Canonical lowercase instruction bytes.",
+    "mnemonic_family": "Normalized operation family.",
+    "operand_shape": "Normalized operand category sequence.",
+    "relocation_class": "Relocation class bound to the byte window, or none.",
+    "transcript_digest": "Digest of the normalized source transcript view.",
+    "source_line": "Original transcript line or compact line reference."
+  },
+  "witness_fields": {
+    "case_id": "Packaged comparison identifier.",
+    "verdict": "agreement, witness, or reject.",
+    "reason": "Reviewer-facing reason for the verdict.",
+    "gnu_row": "GNU objdump byte-ledger row.",
+    "llvm_row": "LLVM objdump byte-ledger row.",
+    "raw_text_diff": "Whether raw transcript text differs.",
+    "ledger_fields": "Fields used for the byte-ledger comparison.",
+    "reviewer_action": "Expected reviewer inspection action."
+  },
+  "verdicts": [
+    "agreement",
+    "witness",
+    "reject"
+  ],
+  "invariants": [
+    "A comparison requires matching section, offset, and byte_length.",
+    "Relocation evidence must be attached to the byte window rather than only to transcript text.",
+    "Transcript digests are provenance anchors and are not used as semantic agreement by themselves.",
+    "The reviewer quick path must not scan host binaries or regenerate the campaign.",
+    "The full recomputation path may regenerate the 384 generated-object campaign only in a clean reviewer or cloud environment."
+  ],
+  "evidence_links": {
+    "packaged_summary": "artifact/evidence/evidence_summary.json",
+    "aggregate_results": "artifact/evidence/results.csv",
+    "ledger_row_samples": "artifact/evidence/byte_offset_ledger_rows.json",
+    "witness_samples": "artifact/evidence/byte_offset_witnesses.json",
+    "extended_report": "artifact/experiments/relocation_concordance_trial/ByteLedger_relocation_concordance_report.json",
+    "holdout_pack": "artifact/benchmarks/external_samples/ByteLedger_relocation_concordance_holdout_pack.json"
+  }
+}

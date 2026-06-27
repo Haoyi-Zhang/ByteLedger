@@ -1,0 +1,242 @@
+\documentclass[sigconf]{acmart}
+
+\setcopyright{none}
+\settopmatter{printacmref=false}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\acmConference[ISSTA/SPLASH 2026]{ISSTA/SPLASH 2026 Tool Demonstration Track}{October 3--9, 2026}{Oakland, CA, USA}
+\acmYear{2026}
+\copyrightyear{2026}
+\acmDOI{}
+\acmISBN{}
+
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{balance}
+\usepackage{microtype}
+\usepackage{xspace}
+\setlist[itemize]{leftmargin=1.05em,itemsep=0.12ex,topsep=0.12ex}
+\setlength{\textfloatsep}{4pt plus 1pt minus 2pt}
+\setlength{\floatsep}{4pt plus 1pt minus 2pt}
+\setlength{\intextsep}{4pt plus 1pt minus 2pt}
+\setlength{\abovecaptionskip}{2pt}
+\setlength{\belowcaptionskip}{-2pt}
+\emergencystretch=1em
+\renewcommand{\bibfont}{\normalsize}
+\setlength{\bibsep}{0pt plus 0.1ex}
+\hyphenation{Byte-Ledger dis-as-sem-bly re-lo-ca-tion dis-as-sem-blers re-as-sem-bly tran-script wit-ness}
+\newcommand{\tool}{ByteLedger\xspace}
+
+\begin{document}
+
+\title{ByteLedger: Byte-Ledger Evidence for Disassembler-Dependent Security Tools}
+
+\author{Haoyi Zhang}
+\orcid{0009-0009-3693-786X}
+\affiliation{%
+  \institution{Xi'an Jiaotong-Liverpool University}
+  \streetaddress{No. 111, Ren'ai Road, Suzhou Industrial Park}
+  \city{Suzhou}
+  \state{Jiangsu}
+  \postcode{215123}
+  \country{China}
+}
+\email{hyeliozhang@gmail.com}
+
+\author{Huaijin Ran}
+\orcid{0009-0009-2482-2344}
+\affiliation{%
+  \institution{Nanyang Technological University}
+  \streetaddress{50 Nanyang Avenue}
+  \city{Singapore}
+  \postcode{639798}
+  \country{Singapore}
+}
+\email{huaijin003@e.ntu.edu.sg}
+
+\begin{abstract}
+Binary-security tools routinely treat a disassembler transcript as evidence.  That contract is brittle: GNU objdump and LLVM objdump may disagree in symbol spelling, relocation syntax, immediates, and aliases even when a consumer only needs byte intervals, mnemonic families, operand shapes, and relocation facts.  They may also agree textually after a filter has dropped the field a rewriter or patcher needed.  \tool replaces transcript comparison with a location-bound byte ledger.  For each object, it records section, offset, byte length, mnemonic family, operand shape, and relocation class, then compares those ledgers across disassemblers.  Agreements become stable byte-local evidence; disagreements become replayable witnesses for patching, gadget, crash-triage, and rewriting workflows.  The packaged study covers 384 generated relocation-bearing x86-64 objects.  Raw text differs in every case.  The strict ledger accepts 30 cases and preserves 354 witnesses, including 140 relocation-sensitive rows.  Host sampling is disabled in the default artifact, so the paper-facing result does not depend on a reviewer's installed binaries.  The demo gives reviewers a concrete object to inspect: a ledger row that can be trusted, or a witness showing exactly where the evidence contract failed.
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012>
+ <concept>
+  <concept_id>10011007.10011006.10011039</concept_id>
+  <concept_desc>Software and its engineering~Software verification and validation</concept_desc>
+  <concept_significance>500</concept_significance>
+ </concept>
+ <concept>
+  <concept_id>10002978.10003022.10003023</concept_id>
+  <concept_desc>Security and privacy~Software security engineering</concept_desc>
+  <concept_significance>300</concept_significance>
+ </concept>
+ <concept>
+  <concept_id>10002978.10003022.10003023.10003024</concept_id>
+  <concept_desc>Security and privacy~Software reverse engineering</concept_desc>
+  <concept_significance>300</concept_significance>
+ </concept>
+</ccs2012>
+\end{CCSXML}
+\ccsdesc[500]{Software and its engineering~Software verification and validation}
+\ccsdesc[300]{Security and privacy~Software security engineering}
+\ccsdesc[300]{Security and privacy~Software reverse engineering}
+\keywords{binary analysis, disassembly, testing, relocation evidence, tool demonstration}
+\maketitle
+
+\section{The Text Contract Is the Wrong Contract}
+A surprising amount of binary-security tooling begins with a disassembler transcript.  A triage rule searches for an instruction shape.  A patching rule checks where a byte interval starts.  A reassembly pass asks whether a relocation is attached to the instruction it is about to move.  A gadget or crash-analysis pipeline needs the address, length, and operand pattern of a short sequence.  None of these consumers wants a pretty transcript.  They want evidence about bytes at locations.
+
+Raw transcript text is a poor way to carry that evidence.  Two disassemblers may spell symbols differently, print immediates in different bases, attach relocations with different syntax, or choose different spacing and aliases.  A text diff then screams even when the downstream consumer has enough evidence to proceed.  More dangerous, a text filter, regular expression, or line-oriented normalizer may accept two outputs while silently dropping a relocation or changing the instruction interval that matters to a binary rewrite step.  Prior work on disassembly, function recovery, reassembly, and binary rewriting has shown that recovered binary structure is difficult to make reliable at full scale~\cite{andriesse2016in-depth,bao2014byteweight,wang2015reassembleable,wang2017ramblr,dinesh2020retrowrite,williamsking2020egalito}.  \tool asks a smaller question first: what exactly did the disassemblers agree on at each byte location?
+
+The demonstration starts with an ordinary object file and two transcripts.  Instead of comparing text lines, \tool extracts a ledger.  Each row binds a section, offset, byte interval, mnemonic family, operand shape, and relocation class.  A downstream consumer can inspect a stable row when the tools agree.  It can inspect a witness when they do not.  This is deliberately less ambitious than proving binary equivalence, but it is the level at which many security tools actually make a decision.
+
+\section{A Ledger for Disassembly Evidence}
+The central relation is location-bound ledger agreement.  Two transcripts agree only when the evidence consumed at a location agrees.  The ledger avoids two common shortcuts.  It does not treat every textual difference as a real conflict, because transcript spelling is not the tool contract.  It also does not accept a weak tuple that ignores relocation or operand evidence, because those fields are where rewriting and patching tools often make irreversible decisions.
+
+\begin{table}[t]
+\caption{ByteLedger's evidence relation.}
+\label{tab:relation}
+\centering
+\small
+\begin{tabular}{p{0.31\linewidth}p{0.54\linewidth}}
+\toprule
+Ledger field & Reason it is part of the tool contract \\
+\midrule
+Section and offset & Identifies the byte location a consumer will patch, jump to, or report \\
+Byte interval & Prevents acceptance when instruction boundaries move \\
+Mnemonic family & Catches disagreements that change the action class while ignoring harmless spelling \\
+Operand shape & Records register, memory, immediate, and branch form without overfitting text \\
+Relocation class & Keeps symbolic and relocation evidence attached to the consuming instruction \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:relation} is the contract shown to users.  The point is not to define a new disassembler; it is to state what a security workflow may safely consume.  A patching tool can accept identical ledger rows, a crash-triage workflow can store mnemonic or interval witnesses, and a reassembly pipeline can require relocation agreement before moving an instruction.  The witness is replayable because it names the object and ledger disagreement rather than only storing a transient text diff.
+
+This scope is intentionally narrow.  \tool does not claim decompiler correctness, whole-binary semantic equivalence, or architecture-general coverage.  It works at the evidence boundary used by disassembler-dependent tools.  That boundary is useful precisely because it is smaller than full semantics.  A user can understand a failing row in a tool demo: this location consumed this byte interval; this operand shape or relocation class differed; this witness should be reviewed before the downstream tool trusts the transcript.
+
+\section{Using ByteLedger}
+A live \tool session has three steps.  First, the user chooses objects for which disassembly evidence matters.  The packaged demonstration uses generated x86-64 ELF objects with calls, branches, RIP-relative loads, immediates, conditional moves, and relocation-bearing stores; installed ELF samples remain an explicit local extension rather than part of the paper claim.  Second, the tool obtains transcripts from GNU objdump and LLVM objdump~\cite{gnuobjdump,llvmobjdump} and parses them into ledger rows.  Third, it reports either a stable ledger agreement or a witness.  The user sees the section-offset location, interval, mnemonic family, operand shape, and relocation evidence that decided the verdict.
+
+The first demo case is deliberately mundane.  The two transcripts differ in spacing and symbol spelling, but the ledger rows agree.  A text diff would make this case noisy; \tool marks it as a stable agreement.  The second case preserves the same instruction interval but attaches different relocation evidence.  A tuple that ignores relocation would accept it.  \tool preserves a witness because a reassembler or patcher may move exactly the instruction whose relocation was lost.  The third case changes the mnemonic family or instruction interval.  That witness is useful for triage because it names the byte location where the tools stopped presenting the same action to a downstream consumer.
+
+The user interface is small by design.  A successful row is a compact certificate that the declared evidence fields matched.  A failed row is not a crash dump; it is a record of the first field where the byte-ledger relation failed.  The demonstration then compares the ledger to two baselines.  Raw text diffing reports differences everywhere in the packaged study.  A weak normalizer reduces noise but accepts evidence that is too coarse for relocation-aware consumers.  \tool sits between those extremes: it rejects text churn as a contract, but it keeps the byte-local facts that a downstream policy must trust.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.92\linewidth]{byteledger-summary.png}
+\caption{Packaged evidence used in the demonstration.  Raw text differs in all 384 generated cases, while the strict location-bound ledger separates 30 stable agreements from 354 replayable witnesses.}
+\Description{Bar chart comparing raw text differences, ledger agreements, and ledger witnesses in the packaged ByteLedger corpus.}
+\label{fig:summary}
+\end{figure}
+
+
+\section{What the Witness Preserves}
+A witness is useful only if it carries the part of the disagreement that a user can act on.  \tool therefore stores the disagreement at the same granularity as the ledger relation.  For a relocation witness, the report does not merely state that the transcript contained a different annotation.  It identifies the location whose instruction consumed relocation evidence, the relocation class observed on each side, and the byte interval affected if a downstream tool moves or rewrites that instruction.  For a mnemonic witness, the report records the mnemonic family rather than the raw spelling.  This is why harmless aliasing can be filtered while a change in action class remains visible.  For an interval witness, the report highlights the byte boundary itself, because a patcher or gadget tool cannot safely use a target location if the tools disagree about where the instruction begins or ends.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.92\linewidth]{byteledger-breakdown.png}
+\caption{Ledger verdicts in the packaged generated corpus.  Host samples are available only as an explicit local extension and are not part of the artifact claim.}
+\Description{Breakdown chart showing ByteLedger stable agreements and witness classes over generated relocation-bearing objects.}
+\label{fig:breakdown}
+\end{figure}
+
+The demonstration uses those witnesses to make the tool boundary concrete.  One accepted row shows how text churn disappears when the ledger agrees.  One relocation witness shows why a row that appears stable under mnemonic and interval checks still cannot be trusted by a relocation-aware consumer.  The same witness format carries mnemonic-family or interval disagreements when such cases appear; the packaged artifact keeps those fields even though relocation witnesses dominate the default generated corpus.  The repeatable habit is simple: before a binary-security workflow consumes a transcript, ask which byte-local evidence it is trusting.
+
+\section{Validation Study}
+The packaged validation study checks 384 generated x86-64 objects.  Every case shows a raw text difference between GNU objdump and LLVM objdump.  That is the first lesson of the tool: transcript text is too sensitive to be a security evidence contract.  The strict ledger relation accepts 30 cases and preserves 354 witnesses.  The corpus includes 140 relocation-sensitive cases.  It reports zero headline mnemonic-family or interval mismatches.  Row-level ledger equality remains stricter than those aggregate counters.  A separate packaged extended report records 13{,}888 validator decisions for the relocation-concordance checker.  That report is archival support for the artifact, not a second paper-facing corpus.  Figure~\ref{fig:summary} gives the high-level picture.
+
+The generated corpus is not a benchmark for all x86-64 software.  It is a stress surface for the evidence relation: calls, RIP-relative references, immediates, conditional moves, short branches, and stores force the checker to bind relocation information to locations.  This boundary keeps the default artifact deterministic and project-local; adopters can add ordinary ELF inputs once they decide which object families matter.
+
+\begin{table}[t]
+\caption{Demonstration evidence and reviewer-facing interpretation.}
+\label{tab:results}
+\centering
+\small
+\begin{tabularx}{\columnwidth}{@{}l r X@{}}
+\toprule
+Measure & Count & Reviewer-facing interpretation \\
+\midrule
+Total cases & 384 & Text comparison is noisy on every input. \\
+Generated objects & 384 & Controlled byte patterns stress the relation. \\
+Host samples & 0 & Explicit local extension, not packaged evidence. \\
+Ledger agreements & 30 & Strict row equality separates a small stable core from text churn. \\
+Witnesses & 354 & Disagreements stay reproducible instead of being normalized away. \\
+Relocation rows & 140 & Symbolic evidence binds to locations. \\
+Mnemonic mismatches & 0 & Ledger still records this field. \\
+Interval mismatches & 0 & Ledger still records this field. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Table~\ref{tab:results} is how the results are presented during the demo.  If the ledger accepted everything, it would be too weak.  If it rejected everything, it would be no better than text diffing.  The study shows that a location-bound relation can identify a small stable core while preserving disagreements that matter to downstream binary-security tools.
+
+The failure modes also explain why this tool is different from a binary rewriter, emulator, or decompiler.  Rewriters such as Ramblr, RetroWrite, Egalito, and BOLT rely on reliable binary evidence in different ways~\cite{wang2017ramblr,dinesh2020retrowrite,williamsking2020egalito,panchenko2019bolt}.  Binary-analysis platforms and instrumentation systems provide richer program representations or execution mechanisms~\cite{brumley2011bap,nethercote2007valgrind,bellard2005qemu,luk2005pin,bruening2003dynamorio}.  \tool is not a replacement for them.  It is a precondition checker for a humble but common question: are the disassembler facts that the next security workflow will consume stable at this byte location?
+
+\paragraph{Relocation-Ledger Boundary.}
+Disassembly correctness has been studied at full binary scale, including instruction recovery, function identification, reassembly, and reassembleable disassembly~\cite{andriesse2016in-depth,bao2014byteweight,wang2015reassembleable,wang2017ramblr}.  Those works motivate a broad lesson: binary structure is difficult to recover and easy to misread.  \tool uses that lesson to design a small demonstration artifact.  It does not try to recover every function or prove that one transcript is the right one.  It asks whether two widely used disassembly front ends present the same location-bound evidence to a downstream consumer.
+
+The relation also differs from binary diffing.  Diffing tools compare functions, graphs, or binaries to find similarity or change.  \tool compares disassembly evidence for the same object under two front ends.  The relevant question is not whether two programs are similar; it is whether two transcripts support the same byte-local security action.  Likewise, the tool differs from ISA manuals, ABI documents, and object-format specifications~\cite{intelmanual,amdmanual,systemvabi,elfspec}.  Those documents define what encodings, calling conventions, relocations, and object records mean.  \tool checks how tool outputs expose the evidence that downstream consumers trust.
+
+There are non-claims.  \tool currently focuses on x86-64 ELF evidence and on two disassembly front ends.  Other architectures, object formats, and front ends require additional parsers and ledger fields.  The ledger is intentionally not a semantic proof.  If a downstream tool needs data-flow, control-flow recovery, or decompiler-level reasoning, this ledger is only an input contract.  That limitation is acceptable for a tool demonstration because the intended user can still use the witness immediately: inspect the byte location, decide whether the disagreement matters, and adjust the downstream policy or trust boundary.
+
+
+\paragraph{Demonstration Script and Practical Use.}
+The demonstration avoids asking an ISSTA audience to debug a large binary.  It shows four short cases: a text-only disagreement the ledger accepts, a relocation disagreement a weak normalizer would miss, a mnemonic-family disagreement visible after formatting is ignored, and an interval witness that shows why byte boundaries cannot be inferred after the fact.  Each case shows the two disassembler views, the ledger row, the verdict, and the downstream action.
+
+This demonstration makes the tool useful even when the user ultimately trusts one disassembler more than the other.  \tool is not asking the user to vote between front ends.  It is asking the user to name the evidence that will be consumed by the next tool.  If a gadget finder only needs byte intervals and mnemonic families, relocation witnesses can be routed to a different review path.  If a rewriter will move an instruction, relocation witnesses are critical.  If a patcher needs the exact byte boundary, interval witnesses are blocking.  The same ledger can therefore support different policies without changing the core evidence relation.
+
+The packaged study records both accepted rows and witness rows.  A successful run is not just a green checkmark; it says how many ledgers were accepted, how many witnesses remain, and which disagreement families were observed.  Future architectures, object formats, or front ends can be added with new parsers and ledger fields, but the contract stays the same: evidence must be tied to the byte location where it will be consumed.
+
+\paragraph{Why This Is a Tool Demo.}
+A research paper on disassembly could study recovery accuracy, semantic lifting, or whole-program rewriting.  \tool instead demonstrates an operational layer that a practitioner can run between existing disassemblers and security workflows.  That makes the paper fit a tool-demonstration track.  The contribution is not a new ISA semantics, and it is not a new binary rewriter.  The contribution is a usable diagnostic surface: a row accepted by the ledger, or a witness explaining the byte-local evidence that failed.
+
+This framing is also why the evaluation favors replayable cases rather than a single large accuracy score.  A downstream tool does not need to know that one disassembler is better on average.  It needs to know whether the evidence at one location is stable enough for the action it is about to take.  The live demo therefore uses small cases first and aggregate counts second.  The counts show that the relation is not hand-picked; the cases show why the relation changes a review decision.
+
+
+\paragraph{Adoption Scenarios.}
+The intended adoption point is a regression suite for a binary-security workflow.  A patching team can keep accepted ledgers as evidence that disassembly inputs remain stable across front-end versions; when a witness appears, it asks whether the disagreement touches the field the rule consumes.  A crash-triage team can prioritize interval or mnemonic witnesses because they change the action reported to an analyst, while harmless textual churn can be ignored.  A reassembly-oriented workflow can be stricter and require relocation agreement before accepting a movable instruction.
+
+Positive rows also matter.  In many testing tools only the counterexample survives, but here an accepted ledger is the record a maintainer wants when a later compiler, assembler, or disassembler upgrade changes a transcript.  The maintainer can compare the new row to the stored row and decide whether the downstream policy should pass, warn, or route the object to manual review.  This is why the tool reports agreements and witnesses with the same byte-local identity instead of treating agreements as disposable summary counts.
+
+The packaged artifact mirrors this paper-facing contract with a byte-provenance note, a byte-offset schema, four disassembler-delta fixtures, and a reviewer workflow that traces the paper counts to structured evidence without rerunning the full campaign locally.  These artifacts are deliberately small enough to inspect during a tool-demo review.  The schema states which row fields are part of the contract, the fixtures show text churn and relocation-sensitive disagreement, and the reviewer workflow connects the quick sanity path to the evidence summary and extended validator report.
+
+An extension does not require changing the argument of the paper.  A new disassembler front end adds a parser, declares which ledger fields it exposes, and runs the same comparison over a curated object suite.  If the front end cannot expose relocation, interval, or operand-shape evidence, \tool records that absence as part of the witness rather than hiding it behind a normalized text line.  That behavior is the operational payoff: a reviewer can see exactly where the evidence contract stops.
+\section{Tool Availability}
+ByteLedger is distributed with documentation for the packaged workflow, extension points, and offline reproduction path.
+Tool access: \emph{[BYTELEDGER-REPOSITORY-URL]}.
+Demonstration video: \emph{[BYTELEDGER-YOUTUBE-DEMO-URL]}, showing the representative workflow, one accepted case, one witness case, and the result summary.
+Archived artifact: \emph{[BYTELEDGER-ARCHIVE-DOI-OR-URL]}, corresponding to the paper artifact.
+If public hosting is unavailable, the same field should state the eligible reviewers and the access procedure.
+
+The demo video shows one accepted ledger row, one harmless textual disagreement, and one witness-bearing byte-window difference.  The archive preserves the packaged objects and evidence files so that a reviewer can repeat the ledger comparison without relying on host-specific sample discovery.
+
+The reviewer quick path checks the frozen evidence, schema, fixtures, and paper-facing figures.  The full path regenerates the extended relocation-concordance report in a clean environment and then verifies the packaged certificate.  The short path gives reviewers an offline sanity check; the full path documents how the 13{,}888-decision validator report can be reproduced without mixing it with the 384-case paper-facing corpus.
+\clearpage
+{\normalsize
+\begin{thebibliography}{99}
+\setlength{\itemsep}{0pt}
+\setlength{\parskip}{0pt}
+\bibitem{andriesse2016in-depth} Dennis Andriesse, Xi Chen, Victor van der Veen, Asia Slowinska, and Herbert Bos. 2016. An In-Depth Analysis of Disassembly on Full-Scale x86/x64 Binaries. USENIX Security. \url{https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/andriesse}.
+\bibitem{wang2017ramblr} Ruoyu Wang, Yan Shoshitaishvili, Antonio Bianchi, Aravind Machiry, John Grosen, Paul Grosen, Christopher Kruegel, and Giovanni Vigna. 2017. Ramblr: Making Reassembly Great Again. NDSS. \url{https://doi.org/10.14722/ndss.2017.23225}.
+\bibitem{dinesh2020retrowrite} Sushant Dinesh, Nathan Burow, Dongyan Xu, and Mathias Payer. 2020. RetroWrite: Statically Instrumenting COTS Binaries for Fuzzing and Sanitization. IEEE S\&P. \url{https://doi.org/10.1109/SP40000.2020.00009}.
+\bibitem{williamsking2020egalito} David Williams-King, Hidenori Kobayashi, Kent Williams-King, Graham Patterson, Frank Spano, Yu Jian Wu, Junfeng Yang, and Vasileios P. Kemerlis. 2020. Egalito: Layout-Agnostic Binary Recompilation. ASPLOS. \url{https://doi.org/10.1145/3373376.3378470}.
+\bibitem{panchenko2019bolt} Maksim Panchenko, Rafael Auler, Bill Nell, and Guilherme Ottoni. 2019. BOLT: A Practical Binary Optimizer for Data Centers and Beyond. CGO. \url{https://doi.org/10.1109/CGO.2019.8661201}.
+\bibitem{brumley2011bap} David Brumley, Ivan Jager, Thanassis Avgerinos, and Edward J. Schwartz. 2011. BAP: A Binary Analysis Platform. CAV. \url{https://doi.org/10.1007/978-3-642-22110-1_37}.
+\bibitem{bao2014byteweight} Tiffany Bao, Jonathan Burket, Maverick Woo, Rafael Turner, and David Brumley. 2014. BYTEWEIGHT: Learning to Recognize Functions in Binary Code. USENIX Security. \url{https://www.usenix.org/conference/usenixsecurity14/technical-sessions/presentation/bao}.
+\bibitem{wang2015reassembleable} Shuai Wang, Pei Wang, and Dinghao Wu. 2015. Reassembleable Disassembling. USENIX Security. \url{https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/wang-shuai}.
+\bibitem{gnuobjdump} GNU Project. 2026. \emph{objdump (GNU Binary Utilities)}. \url{https://sourceware.org/binutils/docs/binutils/objdump.html}.
+\bibitem{llvmobjdump} LLVM Project. 2026. \emph{llvm-objdump: LLVM's Object File Dumper}. \url{https://llvm.org/docs/CommandGuide/llvm-objdump.html}.
+\bibitem{elfspec} Tool Interface Standards Committee. 1995. \emph{Executable and Linking Format (ELF) Specification, Version 1.2}. \url{https://refspecs.linuxfoundation.org/elf/elf.pdf}.
+\bibitem{intelmanual} Intel. 2026. \emph{Intel 64 and IA-32 Architectures Software Developer's Manuals}. \url{https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html}.
+\bibitem{amdmanual} Advanced Micro Devices. 2026. \emph{AMD64 Architecture Programmer's Manual, Volumes 1--5}. \url{https://docs.amd.com/v/u/en-US/40332_4.09_APM_PUB}.
+\bibitem{systemvabi} x86 psABI maintainers. 2026. \emph{x86-64 System V Application Binary Interface Processor Supplement}. \url{https://gitlab.com/x86-psABIs/x86-64-ABI}.
+\bibitem{nethercote2007valgrind} Nicholas Nethercote and Julian Seward. 2007. Valgrind: A Framework for Heavyweight Dynamic Binary Instrumentation. PLDI. \url{https://doi.org/10.1145/1250734.1250746}.
+\bibitem{bellard2005qemu} Fabrice Bellard. 2005. QEMU, a Fast and Portable Dynamic Translator. USENIX ATC. \url{https://www.usenix.org/legacy/event/usenix05/tech/freenix/bellard.html}.
+\bibitem{luk2005pin} Chi-Keung Luk, Robert Cohn, Robert Muth, Harish Patil, Artur Klauser, Geoff Lowney, Steven Wallace, Vijay Janapa Reddi, and Kim Hazelwood. 2005. Pin: Building Customized Program Analysis Tools with Dynamic Instrumentation. PLDI. \url{https://doi.org/10.1145/1065010.1065034}.
+\bibitem{bruening2003dynamorio} Derek Bruening, Timothy Garnett, and Saman Amarasinghe. 2003. An Infrastructure for Adaptive Dynamic Optimization. CGO. \url{https://doi.org/10.1109/CGO.2003.1191551}.
+\end{thebibliography}
+}
+\end{document}

@@ -1,0 +1,135 @@
+{
+  "project": "ByteLedger",
+  "fixture_set": "disassembler-delta-fixtures-v1",
+  "scope": "Small reviewer-facing fixtures for byte-ledger/disassembler-dependent evidence checks.",
+  "fixtures": [
+    {
+      "fixture_id": "agreement-text-churn-ret",
+      "claim_id": "C1",
+      "object_family": "x86_64_text_ret",
+      "gnu_view": {
+        "section": ".text",
+        "offset": 0,
+        "bytes": "c3",
+        "text": "retq",
+        "relocation": "none",
+        "transcript_digest": "fixture-sha256:agreement-ret-gnu"
+      },
+      "llvm_view": {
+        "section": ".text",
+        "offset": 0,
+        "bytes": "c3",
+        "text": "ret",
+        "relocation": "none",
+        "transcript_digest": "fixture-sha256:agreement-ret-llvm"
+      },
+      "ledger_fields": {
+        "section": ".text",
+        "offset": 0,
+        "byte_length": 1,
+        "mnemonic_family": "ret",
+        "operand_shape": "none",
+        "relocation_class": "none"
+      },
+      "expected_verdict": "agreement",
+      "reviewer_question": "Does ByteLedger avoid treating harmless textual spelling churn as a semantic witness?",
+      "evidence_source": "Packaged results.csv agreement rows with raw_text_diffs counted in evidence_summary.json."
+    },
+    {
+      "fixture_id": "witness-relocation-class-call",
+      "claim_id": "C2",
+      "object_family": "x86_64_pc_relative_call",
+      "gnu_view": {
+        "section": ".text",
+        "offset": 16,
+        "bytes": "e800000000",
+        "text": "callq 0x0",
+        "relocation": "R_X86_64_PLT32",
+        "transcript_digest": "fixture-sha256:reloc-call-gnu"
+      },
+      "llvm_view": {
+        "section": ".text",
+        "offset": 16,
+        "bytes": "e800000000",
+        "text": "call 0x0",
+        "relocation": "none",
+        "transcript_digest": "fixture-sha256:reloc-call-llvm"
+      },
+      "ledger_fields": {
+        "section": ".text",
+        "offset": 16,
+        "byte_length": 5,
+        "mnemonic_family": "call",
+        "operand_shape": "pc_relative_symbol",
+        "relocation_class": "R_X86_64_PLT32"
+      },
+      "expected_verdict": "witness",
+      "reviewer_question": "Can the reviewer see that the disagreement is the relocation fact, not merely call syntax?",
+      "evidence_source": "Relocation-sensitive packaged rows and the extended relocation-concordance report."
+    },
+    {
+      "fixture_id": "witness-mnemonic-family-branch",
+      "claim_id": "C3",
+      "object_family": "x86_64_conditional_branch",
+      "gnu_view": {
+        "section": ".text",
+        "offset": 32,
+        "bytes": "7405",
+        "text": "je 0x39",
+        "relocation": "none",
+        "transcript_digest": "fixture-sha256:branch-gnu"
+      },
+      "llvm_view": {
+        "section": ".text",
+        "offset": 32,
+        "bytes": "7405",
+        "text": "jz 0x39",
+        "relocation": "none",
+        "transcript_digest": "fixture-sha256:branch-llvm"
+      },
+      "ledger_fields": {
+        "section": ".text",
+        "offset": 32,
+        "byte_length": 2,
+        "mnemonic_family": "conditional_branch",
+        "operand_shape": "pc_relative_imm8",
+        "relocation_class": "none"
+      },
+      "expected_verdict": "agreement",
+      "reviewer_question": "Does the byte-offset ledger preserve replayability while normalizing equivalent mnemonic aliases?",
+      "evidence_source": "Parser unit test plus packaged agreement rows."
+    },
+    {
+      "fixture_id": "witness-byte-interval-shift",
+      "claim_id": "C4",
+      "object_family": "x86_64_rip_relative_load",
+      "gnu_view": {
+        "section": ".text",
+        "offset": 48,
+        "bytes": "488b0500000000",
+        "text": "mov 0x0(%rip),%rax",
+        "relocation": "R_X86_64_PC32",
+        "transcript_digest": "fixture-sha256:rip-load-gnu"
+      },
+      "llvm_view": {
+        "section": ".text",
+        "offset": 49,
+        "bytes": "8b0500000000",
+        "text": "movl 0x0(%rip),%eax",
+        "relocation": "R_X86_64_PC32",
+        "transcript_digest": "fixture-sha256:rip-load-llvm"
+      },
+      "ledger_fields": {
+        "section": ".text",
+        "offset": 48,
+        "byte_length": 7,
+        "mnemonic_family": "mov",
+        "operand_shape": "rip_relative_load",
+        "relocation_class": "R_X86_64_PC32"
+      },
+      "expected_verdict": "witness",
+      "reviewer_question": "Does ByteLedger reject a weaker baseline that ignores byte-window alignment?",
+      "evidence_source": "Extended report weaker-baseline false-accept counters."
+    }
+  ]
+}

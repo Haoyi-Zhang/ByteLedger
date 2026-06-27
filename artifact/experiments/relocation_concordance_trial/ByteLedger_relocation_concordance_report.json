@@ -1,0 +1,77 @@
+{
+  "claim": "relocation-stable byte evidence",
+  "domain_stressor": "relocation-mask stability under disassembly transcript drift",
+  "method": "ByteLedger",
+  "mode": "full",
+  "ok": true,
+  "paths": {
+    "decisions_csv": "artifact/experiments/relocation_concordance_trial/ByteLedger_relocation_concordance_decisions.csv",
+    "holdout_pack": "artifact/benchmarks/external_samples/ByteLedger_relocation_concordance_holdout_pack.json"
+  },
+  "project": "ByteLedger",
+  "quality": {
+    "accepted": 1935,
+    "baseline_holdout_error_rate_ci": {
+      "blocker-blind": {
+        "high95": 0.28547297297297297,
+        "low95": 0.2693412162162162,
+        "mean": 0.27744932432432434
+      },
+      "first-obligation": {
+        "high95": 0.5028716216216216,
+        "low95": 0.4851351351351351,
+        "mean": 0.49484797297297295
+      },
+      "majority-obligation": {
+        "high95": 0.21283783783783783,
+        "low95": 0.1991554054054054,
+        "mean": 0.20650337837837837
+      },
+      "negative-only": {
+        "high95": 0.4877533783783784,
+        "low95": 0.47035472972972975,
+        "mean": 0.47905405405405405
+      }
+    },
+    "baseline_wrong_cases": {
+      "blocker-blind": 4126,
+      "first-obligation": 7170,
+      "majority-obligation": 2846,
+      "negative-only": 7463
+    },
+    "dialect_counts": {
+      "elfutils_notes": 1640,
+      "gnu_objdump": 1640,
+      "llvm_objdump": 1832,
+      "macho_otool": 1832,
+      "pe_coff_dump": 1640,
+      "readelf_relocs": 1832,
+      "relocated_object": 1640,
+      "stripped_binary": 1832
+    },
+    "family_counts": {
+      "relocation_concordance-ablation": 1536,
+      "relocation_concordance-boundary": 8192,
+      "relocation_concordance-contrast": 1728,
+      "relocation_concordance-external-holdout": 768,
+      "relocation_concordance-finite": 512,
+      "relocation_concordance-metamorphic": 1152
+    },
+    "host_wide_scan": false,
+    "independent_disagreements": 0,
+    "minimum_baseline_separation": 2846,
+    "minimum_holdout_error_low95": 0.1991554054054054,
+    "network_used": false,
+    "partition_counts": {
+      "ablation": 1536,
+      "finite": 512,
+      "holdout": 11840
+    },
+    "rejected": 11953,
+    "runtime_seconds": 6.3422,
+    "total_decisions": 13888,
+    "witnessless_rejections": 0
+  },
+  "trial": "RelocationConcordance",
+  "user_role": "binary-analysis maintainer"
+}

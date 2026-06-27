@@ -1,0 +1,91 @@
+{
+  "project": "ByteLedger",
+  "schema_version": "byte-offset-ledger-v1",
+  "purpose": "Reviewer-visible disagreement witnesses whose nested rows conform to byte_offset_ledger_schema.json.",
+  "witnesses": [
+    {
+      "case_id": "witness-relocation-class-call",
+      "verdict": "witness",
+      "reason": "GNU exposes R_X86_64_PLT32 for the byte window while LLVM's packaged view has no relocation record.",
+      "gnu_row": {
+        "artifact_id": "witness-relocation-class-call",
+        "disassembler": "gnu_objdump",
+        "section": ".text",
+        "offset": 16,
+        "byte_length": 5,
+        "byte_hex": "e800000000",
+        "mnemonic_family": "call",
+        "operand_shape": "pc_relative_symbol",
+        "relocation_class": "R_X86_64_PLT32",
+        "transcript_digest": "fixture-sha256:reloc-call-gnu",
+        "source_line": "10: e8 00 00 00 00 callq 0x0 ; R_X86_64_PLT32"
+      },
+      "llvm_row": {
+        "artifact_id": "witness-relocation-class-call",
+        "disassembler": "llvm_objdump",
+        "section": ".text",
+        "offset": 16,
+        "byte_length": 5,
+        "byte_hex": "e800000000",
+        "mnemonic_family": "call",
+        "operand_shape": "pc_relative_symbol",
+        "relocation_class": "none",
+        "transcript_digest": "fixture-sha256:reloc-call-llvm",
+        "source_line": "10: e8 00 00 00 00 call 0x0"
+      },
+      "raw_text_diff": true,
+      "ledger_fields": [
+        "section",
+        "offset",
+        "byte_length",
+        "byte_hex",
+        "mnemonic_family",
+        "operand_shape",
+        "relocation_class"
+      ],
+      "reviewer_action": "Reviewer should inspect the relocation_class field before allowing a downstream rewriter or patcher to consume the row."
+    },
+    {
+      "case_id": "witness-byte-interval-shift",
+      "verdict": "witness",
+      "reason": "The two views attach the same relocation class to different byte intervals, which a line-normalizing baseline can miss.",
+      "gnu_row": {
+        "artifact_id": "witness-byte-interval-shift",
+        "disassembler": "gnu_objdump",
+        "section": ".text",
+        "offset": 48,
+        "byte_length": 7,
+        "byte_hex": "488b0500000000",
+        "mnemonic_family": "mov",
+        "operand_shape": "rip_relative_load",
+        "relocation_class": "R_X86_64_PC32",
+        "transcript_digest": "fixture-sha256:rip-load-gnu",
+        "source_line": "30: 48 8b 05 00 00 00 00 mov 0x0(%rip),%rax ; R_X86_64_PC32"
+      },
+      "llvm_row": {
+        "artifact_id": "witness-byte-interval-shift",
+        "disassembler": "llvm_objdump",
+        "section": ".text",
+        "offset": 49,
+        "byte_length": 6,
+        "byte_hex": "8b0500000000",
+        "mnemonic_family": "mov",
+        "operand_shape": "rip_relative_load",
+        "relocation_class": "R_X86_64_PC32",
+        "transcript_digest": "fixture-sha256:rip-load-llvm",
+        "source_line": "31: 8b 05 00 00 00 00 movl 0x0(%rip),%eax ; R_X86_64_PC32"
+      },
+      "raw_text_diff": true,
+      "ledger_fields": [
+        "section",
+        "offset",
+        "byte_length",
+        "byte_hex",
+        "mnemonic_family",
+        "operand_shape",
+        "relocation_class"
+      ],
+      "reviewer_action": "Reviewer should reject the case for byte-window instability and inspect the stored transcript digests before triage."
+    }
+  ]
+}

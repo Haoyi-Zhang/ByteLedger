@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use ByteLedger, cite the associated ISSTA/SPLASH 2026 Tool Demonstration paper."
+title: "ByteLedger: Byte-Ledger Evidence for Disassembler-Dependent Security Tools"
+authors:
+  - given-names: "Haoyi"
+    family-names: "Zhang"
+    orcid: "https://orcid.org/0009-0009-3693-786X"
+    affiliation: "Xi'an Jiaotong-Liverpool University"
+  - given-names: "Huaijin"
+    family-names: "Ran"
+    orcid: "https://orcid.org/0009-0009-2482-2344"
+    affiliation: "Nanyang Technological University"
+date-released: 2026-06-26
+type: software
+license: MIT
+repository-code: "https://github.com/Haoyi-Zhang/ByteLedger"

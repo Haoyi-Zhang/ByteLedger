@@ -1,0 +1,26 @@
+{
+  "upload_type": "software",
+  "title": "ByteLedger: Byte-Ledger Evidence for Disassembler-Dependent Security Tools",
+  "creators": [
+    {
+      "name": "Zhang, Haoyi",
+      "orcid": "0009-0009-3693-786X",
+      "affiliation": "Xi'an Jiaotong-Liverpool University"
+    },
+    {
+      "name": "Ran, Huaijin",
+      "orcid": "0009-0009-2482-2344",
+      "affiliation": "Nanyang Technological University"
+    }
+  ],
+  "description": "Artifact package for ByteLedger: Byte-Ledger Evidence for Disassembler-Dependent Security Tools. The package contains the paper PDF and source, executable artifact, packaged evidence, reproduction entry points, demo script, and archive notes.",
+  "keywords": [
+    "software engineering",
+    "tool demonstration",
+    "relocation-aware byte-window evidence",
+    "ByteLedger"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "related_identifiers": []
+}

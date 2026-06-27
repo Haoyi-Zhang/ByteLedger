@@ -1,0 +1,5142 @@
+{
+  "claim": "relocation-stable byte evidence",
+  "domain_stressor": "relocation-mask stability under disassembly transcript drift",
+  "host_wide_scan": false,
+  "method": "ByteLedger",
+  "network_required": false,
+  "project": "ByteLedger",
+  "records": [
+    {
+      "case_id": "holdout-0000",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": false,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-0"
+    },
+    {
+      "case_id": "holdout-0001",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-1"
+    },
+    {
+      "case_id": "holdout-0002",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-2"
+    },
+    {
+      "case_id": "holdout-0003",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-3"
+    },
+    {
+      "case_id": "holdout-0004",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-4"
+    },
+    {
+      "case_id": "holdout-0005",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-5"
+    },
+    {
+      "case_id": "holdout-0006",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-6"
+    },
+    {
+      "case_id": "holdout-0007",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": false,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-7"
+    },
+    {
+      "case_id": "holdout-0008",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-8"
+    },
+    {
+      "case_id": "holdout-0009",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-9"
+    },
+    {
+      "case_id": "holdout-0010",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-10"
+    },
+    {
+      "case_id": "holdout-0011",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-11"
+    },
+    {
+      "case_id": "holdout-0012",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-12"
+    },
+    {
+      "case_id": "holdout-0013",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-13"
+    },
+    {
+      "case_id": "holdout-0014",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": false,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-14"
+    },
+    {
+      "case_id": "holdout-0015",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-15"
+    },
+    {
+      "case_id": "holdout-0016",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-16"
+    },
+    {
+      "case_id": "holdout-0017",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-17"
+    },
+    {
+      "case_id": "holdout-0018",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-18"
+    },
+    {
+      "case_id": "holdout-0019",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-19"
+    },
+    {
+      "case_id": "holdout-0020",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-20"
+    },
+    {
+      "case_id": "holdout-0021",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": false
+      },
+      "perturbation": "gnu_objdump-transfer-shape-21"
+    },
+    {
+      "case_id": "holdout-0022",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-22"
+    },
+    {
+      "case_id": "holdout-0023",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-23"
+    },
+    {
+      "case_id": "holdout-0024",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-24"
+    },
+    {
+      "case_id": "holdout-0025",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-25"
+    },
+    {
+      "case_id": "holdout-0026",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-26"
+    },
+    {
+      "case_id": "holdout-0027",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-27"
+    },
+    {
+      "case_id": "holdout-0028",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": false,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-28"
+    },
+    {
+      "case_id": "holdout-0029",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-29"
+    },
+    {
+      "case_id": "holdout-0030",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-30"
+    },
+    {
+      "case_id": "holdout-0031",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-31"
+    },
+    {
+      "case_id": "holdout-0032",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-32"
+    },
+    {
+      "case_id": "holdout-0033",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-33"
+    },
+    {
+      "case_id": "holdout-0034",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-34"
+    },
+    {
+      "case_id": "holdout-0035",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": false,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-35"
+    },
+    {
+      "case_id": "holdout-0036",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-36"
+    },
+    {
+      "case_id": "holdout-0037",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-37"
+    },
+    {
+      "case_id": "holdout-0038",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-38"
+    },
+    {
+      "case_id": "holdout-0039",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-39"
+    },
+    {
+      "case_id": "holdout-0040",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-40"
+    },
+    {
+      "case_id": "holdout-0041",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-41"
+    },
+    {
+      "case_id": "holdout-0042",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": false,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-42"
+    },
+    {
+      "case_id": "holdout-0043",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-43"
+    },
+    {
+      "case_id": "holdout-0044",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-44"
+    },
+    {
+      "case_id": "holdout-0045",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-45"
+    },
+    {
+      "case_id": "holdout-0046",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-46"
+    },
+    {
+      "case_id": "holdout-0047",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-47"
+    },
+    {
+      "case_id": "holdout-0048",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-48"
+    },
+    {
+      "case_id": "holdout-0049",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": false,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-49"
+    },
+    {
+      "case_id": "holdout-0050",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-50"
+    },
+    {
+      "case_id": "holdout-0051",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-51"
+    },
+    {
+      "case_id": "holdout-0052",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-52"
+    },
+    {
+      "case_id": "holdout-0053",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-53"
+    },
+    {
+      "case_id": "holdout-0054",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-54"
+    },
+    {
+      "case_id": "holdout-0055",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-55"
+    },
+    {
+      "case_id": "holdout-0056",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": false,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-56"
+    },
+    {
+      "case_id": "holdout-0057",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-57"
+    },
+    {
+      "case_id": "holdout-0058",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-58"
+    },
+    {
+      "case_id": "holdout-0059",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-59"
+    },
+    {
+      "case_id": "holdout-0060",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-60"
+    },
+    {
+      "case_id": "holdout-0061",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-61"
+    },
+    {
+      "case_id": "holdout-0062",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-62"
+    },
+    {
+      "case_id": "holdout-0063",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": false,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-63"
+    },
+    {
+      "case_id": "holdout-0064",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-64"
+    },
+    {
+      "case_id": "holdout-0065",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-65"
+    },
+    {
+      "case_id": "holdout-0066",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-66"
+    },
+    {
+      "case_id": "holdout-0067",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-67"
+    },
+    {
+      "case_id": "holdout-0068",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-68"
+    },
+    {
+      "case_id": "holdout-0069",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-69"
+    },
+    {
+      "case_id": "holdout-0070",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": false,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-70"
+    },
+    {
+      "case_id": "holdout-0071",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-71"
+    },
+    {
+      "case_id": "holdout-0072",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-72"
+    },
+    {
+      "case_id": "holdout-0073",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-73"
+    },
+    {
+      "case_id": "holdout-0074",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-74"
+    },
+    {
+      "case_id": "holdout-0075",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-75"
+    },
+    {
+      "case_id": "holdout-0076",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-76"
+    },
+    {
+      "case_id": "holdout-0077",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": false
+      },
+      "perturbation": "gnu_objdump-transfer-shape-77"
+    },
+    {
+      "case_id": "holdout-0078",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-78"
+    },
+    {
+      "case_id": "holdout-0079",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-79"
+    },
+    {
+      "case_id": "holdout-0080",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-80"
+    },
+    {
+      "case_id": "holdout-0081",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-81"
+    },
+    {
+      "case_id": "holdout-0082",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-82"
+    },
+    {
+      "case_id": "holdout-0083",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-83"
+    },
+    {
+      "case_id": "holdout-0084",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": false,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-84"
+    },
+    {
+      "case_id": "holdout-0085",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-85"
+    },
+    {
+      "case_id": "holdout-0086",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-86"
+    },
+    {
+      "case_id": "holdout-0087",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-87"
+    },
+    {
+      "case_id": "holdout-0088",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-88"
+    },
+    {
+      "case_id": "holdout-0089",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-89"
+    },
+    {
+      "case_id": "holdout-0090",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-90"
+    },
+    {
+      "case_id": "holdout-0091",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": false,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-91"
+    },
+    {
+      "case_id": "holdout-0092",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-92"
+    },
+    {
+      "case_id": "holdout-0093",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-93"
+    },
+    {
+      "case_id": "holdout-0094",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-94"
+    },
+    {
+      "case_id": "holdout-0095",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-95"
+    },
+    {
+      "case_id": "holdout-0096",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-96"
+    },
+    {
+      "case_id": "holdout-0097",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-97"
+    },
+    {
+      "case_id": "holdout-0098",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": false,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-98"
+    },
+    {
+      "case_id": "holdout-0099",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-99"
+    },
+    {
+      "case_id": "holdout-0100",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-100"
+    },
+    {
+      "case_id": "holdout-0101",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-101"
+    },
+    {
+      "case_id": "holdout-0102",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-102"
+    },
+    {
+      "case_id": "holdout-0103",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-103"
+    },
+    {
+      "case_id": "holdout-0104",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-104"
+    },
+    {
+      "case_id": "holdout-0105",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": false,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-105"
+    },
+    {
+      "case_id": "holdout-0106",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-106"
+    },
+    {
+      "case_id": "holdout-0107",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-107"
+    },
+    {
+      "case_id": "holdout-0108",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-108"
+    },
+    {
+      "case_id": "holdout-0109",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-109"
+    },
+    {
+      "case_id": "holdout-0110",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-110"
+    },
+    {
+      "case_id": "holdout-0111",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-111"
+    },
+    {
+      "case_id": "holdout-0112",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": false,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-112"
+    },
+    {
+      "case_id": "holdout-0113",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-113"
+    },
+    {
+      "case_id": "holdout-0114",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-114"
+    },
+    {
+      "case_id": "holdout-0115",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-115"
+    },
+    {
+      "case_id": "holdout-0116",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-116"
+    },
+    {
+      "case_id": "holdout-0117",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-117"
+    },
+    {
+      "case_id": "holdout-0118",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-118"
+    },
+    {
+      "case_id": "holdout-0119",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": false,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-119"
+    },
+    {
+      "case_id": "holdout-0120",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-120"
+    },
+    {
+      "case_id": "holdout-0121",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-121"
+    },
+    {
+      "case_id": "holdout-0122",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-122"
+    },
+    {
+      "case_id": "holdout-0123",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-123"
+    },
+    {
+      "case_id": "holdout-0124",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-124"
+    },
+    {
+      "case_id": "holdout-0125",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-125"
+    },
+    {
+      "case_id": "holdout-0126",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": false,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-126"
+    },
+    {
+      "case_id": "holdout-0127",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-127"
+    },
+    {
+      "case_id": "holdout-0128",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-128"
+    },
+    {
+      "case_id": "holdout-0129",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-129"
+    },
+    {
+      "case_id": "holdout-0130",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-130"
+    },
+    {
+      "case_id": "holdout-0131",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-131"
+    },
+    {
+      "case_id": "holdout-0132",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-132"
+    },
+    {
+      "case_id": "holdout-0133",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": false
+      },
+      "perturbation": "gnu_objdump-transfer-shape-133"
+    },
+    {
+      "case_id": "holdout-0134",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-134"
+    },
+    {
+      "case_id": "holdout-0135",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-135"
+    },
+    {
+      "case_id": "holdout-0136",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-136"
+    },
+    {
+      "case_id": "holdout-0137",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-137"
+    },
+    {
+      "case_id": "holdout-0138",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-138"
+    },
+    {
+      "case_id": "holdout-0139",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-139"
+    },
+    {
+      "case_id": "holdout-0140",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": false,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-140"
+    },
+    {
+      "case_id": "holdout-0141",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-141"
+    },
+    {
+      "case_id": "holdout-0142",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-142"
+    },
+    {
+      "case_id": "holdout-0143",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-143"
+    },
+    {
+      "case_id": "holdout-0144",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-144"
+    },
+    {
+      "case_id": "holdout-0145",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-145"
+    },
+    {
+      "case_id": "holdout-0146",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-146"
+    },
+    {
+      "case_id": "holdout-0147",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": false,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-147"
+    },
+    {
+      "case_id": "holdout-0148",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-148"
+    },
+    {
+      "case_id": "holdout-0149",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-149"
+    },
+    {
+      "case_id": "holdout-0150",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-150"
+    },
+    {
+      "case_id": "holdout-0151",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-151"
+    },
+    {
+      "case_id": "holdout-0152",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-152"
+    },
+    {
+      "case_id": "holdout-0153",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-153"
+    },
+    {
+      "case_id": "holdout-0154",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": false,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-154"
+    },
+    {
+      "case_id": "holdout-0155",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-155"
+    },
+    {
+      "case_id": "holdout-0156",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-156"
+    },
+    {
+      "case_id": "holdout-0157",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-157"
+    },
+    {
+      "case_id": "holdout-0158",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-158"
+    },
+    {
+      "case_id": "holdout-0159",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-159"
+    },
+    {
+      "case_id": "holdout-0160",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-160"
+    },
+    {
+      "case_id": "holdout-0161",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": false,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-161"
+    },
+    {
+      "case_id": "holdout-0162",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-162"
+    },
+    {
+      "case_id": "holdout-0163",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-163"
+    },
+    {
+      "case_id": "holdout-0164",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-164"
+    },
+    {
+      "case_id": "holdout-0165",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-165"
+    },
+    {
+      "case_id": "holdout-0166",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-166"
+    },
+    {
+      "case_id": "holdout-0167",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-167"
+    },
+    {
+      "case_id": "holdout-0168",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": false,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-168"
+    },
+    {
+      "case_id": "holdout-0169",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-169"
+    },
+    {
+      "case_id": "holdout-0170",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-170"
+    },
+    {
+      "case_id": "holdout-0171",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-171"
+    },
+    {
+      "case_id": "holdout-0172",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-172"
+    },
+    {
+      "case_id": "holdout-0173",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-173"
+    },
+    {
+      "case_id": "holdout-0174",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-174"
+    },
+    {
+      "case_id": "holdout-0175",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": false,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-175"
+    },
+    {
+      "case_id": "holdout-0176",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-176"
+    },
+    {
+      "case_id": "holdout-0177",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-177"
+    },
+    {
+      "case_id": "holdout-0178",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-178"
+    },
+    {
+      "case_id": "holdout-0179",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-179"
+    },
+    {
+      "case_id": "holdout-0180",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-180"
+    },
+    {
+      "case_id": "holdout-0181",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-181"
+    },
+    {
+      "case_id": "holdout-0182",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": false,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-182"
+    },
+    {
+      "case_id": "holdout-0183",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-183"
+    },
+    {
+      "case_id": "holdout-0184",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-184"
+    },
+    {
+      "case_id": "holdout-0185",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-185"
+    },
+    {
+      "case_id": "holdout-0186",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-186"
+    },
+    {
+      "case_id": "holdout-0187",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-187"
+    },
+    {
+      "case_id": "holdout-0188",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-188"
+    },
+    {
+      "case_id": "holdout-0189",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": false
+      },
+      "perturbation": "gnu_objdump-transfer-shape-189"
+    },
+    {
+      "case_id": "holdout-0190",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-190"
+    },
+    {
+      "case_id": "holdout-0191",
+      "dialect": "gnu_objdump",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "gnu_objdump-transfer-shape-191"
+    },
+    {
+      "case_id": "holdout-0192",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": false,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-0"
+    },
+    {
+      "case_id": "holdout-0193",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-1"
+    },
+    {
+      "case_id": "holdout-0194",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-2"
+    },
+    {
+      "case_id": "holdout-0195",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-3"
+    },
+    {
+      "case_id": "holdout-0196",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-4"
+    },
+    {
+      "case_id": "holdout-0197",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-5"
+    },
+    {
+      "case_id": "holdout-0198",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-6"
+    },
+    {
+      "case_id": "holdout-0199",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": false,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-7"
+    },
+    {
+      "case_id": "holdout-0200",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-8"
+    },
+    {
+      "case_id": "holdout-0201",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-9"
+    },
+    {
+      "case_id": "holdout-0202",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-10"
+    },
+    {
+      "case_id": "holdout-0203",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-11"
+    },
+    {
+      "case_id": "holdout-0204",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-12"
+    },
+    {
+      "case_id": "holdout-0205",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-13"
+    },
+    {
+      "case_id": "holdout-0206",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": false,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-14"
+    },
+    {
+      "case_id": "holdout-0207",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-15"
+    },
+    {
+      "case_id": "holdout-0208",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-16"
+    },
+    {
+      "case_id": "holdout-0209",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-17"
+    },
+    {
+      "case_id": "holdout-0210",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-18"
+    },
+    {
+      "case_id": "holdout-0211",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-19"
+    },
+    {
+      "case_id": "holdout-0212",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-20"
+    },
+    {
+      "case_id": "holdout-0213",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": false
+      },
+      "perturbation": "elfutils_notes-transfer-shape-21"
+    },
+    {
+      "case_id": "holdout-0214",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-22"
+    },
+    {
+      "case_id": "holdout-0215",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-23"
+    },
+    {
+      "case_id": "holdout-0216",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-24"
+    },
+    {
+      "case_id": "holdout-0217",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-25"
+    },
+    {
+      "case_id": "holdout-0218",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-26"
+    },
+    {
+      "case_id": "holdout-0219",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-27"
+    },
+    {
+      "case_id": "holdout-0220",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": false,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-28"
+    },
+    {
+      "case_id": "holdout-0221",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-29"
+    },
+    {
+      "case_id": "holdout-0222",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-30"
+    },
+    {
+      "case_id": "holdout-0223",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-31"
+    },
+    {
+      "case_id": "holdout-0224",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-32"
+    },
+    {
+      "case_id": "holdout-0225",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-33"
+    },
+    {
+      "case_id": "holdout-0226",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-34"
+    },
+    {
+      "case_id": "holdout-0227",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": false,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-35"
+    },
+    {
+      "case_id": "holdout-0228",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-36"
+    },
+    {
+      "case_id": "holdout-0229",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-37"
+    },
+    {
+      "case_id": "holdout-0230",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-38"
+    },
+    {
+      "case_id": "holdout-0231",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-39"
+    },
+    {
+      "case_id": "holdout-0232",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-40"
+    },
+    {
+      "case_id": "holdout-0233",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-41"
+    },
+    {
+      "case_id": "holdout-0234",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": false,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-42"
+    },
+    {
+      "case_id": "holdout-0235",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-43"
+    },
+    {
+      "case_id": "holdout-0236",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-44"
+    },
+    {
+      "case_id": "holdout-0237",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-45"
+    },
+    {
+      "case_id": "holdout-0238",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-46"
+    },
+    {
+      "case_id": "holdout-0239",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-47"
+    },
+    {
+      "case_id": "holdout-0240",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-48"
+    },
+    {
+      "case_id": "holdout-0241",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": false,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-49"
+    },
+    {
+      "case_id": "holdout-0242",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-50"
+    },
+    {
+      "case_id": "holdout-0243",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-51"
+    },
+    {
+      "case_id": "holdout-0244",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-52"
+    },
+    {
+      "case_id": "holdout-0245",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-53"
+    },
+    {
+      "case_id": "holdout-0246",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-54"
+    },
+    {
+      "case_id": "holdout-0247",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-55"
+    },
+    {
+      "case_id": "holdout-0248",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": false,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-56"
+    },
+    {
+      "case_id": "holdout-0249",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-57"
+    },
+    {
+      "case_id": "holdout-0250",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-58"
+    },
+    {
+      "case_id": "holdout-0251",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-59"
+    },
+    {
+      "case_id": "holdout-0252",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-60"
+    },
+    {
+      "case_id": "holdout-0253",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-61"
+    },
+    {
+      "case_id": "holdout-0254",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-62"
+    },
+    {
+      "case_id": "holdout-0255",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": false,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-63"
+    },
+    {
+      "case_id": "holdout-0256",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-64"
+    },
+    {
+      "case_id": "holdout-0257",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-65"
+    },
+    {
+      "case_id": "holdout-0258",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-66"
+    },
+    {
+      "case_id": "holdout-0259",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-67"
+    },
+    {
+      "case_id": "holdout-0260",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-68"
+    },
+    {
+      "case_id": "holdout-0261",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-69"
+    },
+    {
+      "case_id": "holdout-0262",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": false,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-70"
+    },
+    {
+      "case_id": "holdout-0263",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-71"
+    },
+    {
+      "case_id": "holdout-0264",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-72"
+    },
+    {
+      "case_id": "holdout-0265",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-73"
+    },
+    {
+      "case_id": "holdout-0266",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-74"
+    },
+    {
+      "case_id": "holdout-0267",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-75"
+    },
+    {
+      "case_id": "holdout-0268",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-76"
+    },
+    {
+      "case_id": "holdout-0269",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": false
+      },
+      "perturbation": "elfutils_notes-transfer-shape-77"
+    },
+    {
+      "case_id": "holdout-0270",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-78"
+    },
+    {
+      "case_id": "holdout-0271",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-79"
+    },
+    {
+      "case_id": "holdout-0272",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-80"
+    },
+    {
+      "case_id": "holdout-0273",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-81"
+    },
+    {
+      "case_id": "holdout-0274",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-82"
+    },
+    {
+      "case_id": "holdout-0275",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-83"
+    },
+    {
+      "case_id": "holdout-0276",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": false,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-84"
+    },
+    {
+      "case_id": "holdout-0277",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-85"
+    },
+    {
+      "case_id": "holdout-0278",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-86"
+    },
+    {
+      "case_id": "holdout-0279",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-87"
+    },
+    {
+      "case_id": "holdout-0280",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-88"
+    },
+    {
+      "case_id": "holdout-0281",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-89"
+    },
+    {
+      "case_id": "holdout-0282",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-90"
+    },
+    {
+      "case_id": "holdout-0283",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": false,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-91"
+    },
+    {
+      "case_id": "holdout-0284",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-92"
+    },
+    {
+      "case_id": "holdout-0285",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-93"
+    },
+    {
+      "case_id": "holdout-0286",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-94"
+    },
+    {
+      "case_id": "holdout-0287",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-95"
+    },
+    {
+      "case_id": "holdout-0288",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-96"
+    },
+    {
+      "case_id": "holdout-0289",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-97"
+    },
+    {
+      "case_id": "holdout-0290",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": false,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-98"
+    },
+    {
+      "case_id": "holdout-0291",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-99"
+    },
+    {
+      "case_id": "holdout-0292",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-100"
+    },
+    {
+      "case_id": "holdout-0293",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-101"
+    },
+    {
+      "case_id": "holdout-0294",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-102"
+    },
+    {
+      "case_id": "holdout-0295",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-103"
+    },
+    {
+      "case_id": "holdout-0296",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-104"
+    },
+    {
+      "case_id": "holdout-0297",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": false,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-105"
+    },
+    {
+      "case_id": "holdout-0298",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-106"
+    },
+    {
+      "case_id": "holdout-0299",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-107"
+    },
+    {
+      "case_id": "holdout-0300",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-108"
+    },
+    {
+      "case_id": "holdout-0301",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-109"
+    },
+    {
+      "case_id": "holdout-0302",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-110"
+    },
+    {
+      "case_id": "holdout-0303",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-111"
+    },
+    {
+      "case_id": "holdout-0304",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": false,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-112"
+    },
+    {
+      "case_id": "holdout-0305",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-113"
+    },
+    {
+      "case_id": "holdout-0306",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": true,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-114"
+    },
+    {
+      "case_id": "holdout-0307",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-115"
+    },
+    {
+      "case_id": "holdout-0308",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-116"
+    },
+    {
+      "case_id": "holdout-0309",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-117"
+    },
+    {
+      "case_id": "holdout-0310",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-118"
+    },
+    {
+      "case_id": "holdout-0311",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": false,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-119"
+    },
+    {
+      "case_id": "holdout-0312",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-120"
+    },
+    {
+      "case_id": "holdout-0313",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-121"
+    },
+    {
+      "case_id": "holdout-0314",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-122"
+    },
+    {
+      "case_id": "holdout-0315",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-123"
+    },
+    {
+      "case_id": "holdout-0316",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-124"
+    },
+    {
+      "case_id": "holdout-0317",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-125"
+    },
+    {
+      "case_id": "holdout-0318",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": false,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-126"
+    },
+    {
+      "case_id": "holdout-0319",
+      "dialect": "elfutils_notes",
+      "features": {
+        "byte_window": true,
+        "mnemonic_family": true,
+        "negative_control": false,
+        "offset_stability": true,
+        "operand_shape": true,
+        "relocation_mask": true,
+        "reviewer_witness": true,
+        "section_span": true,
+        "symbol_scope": true
+      },
+      "perturbation": "elfutils_notes-transfer-shape-127"
+    }
+  ],
+  "schema": [
+    "section_span",
+    "byte_window",
+    "relocation_mask",
+    "symbol_scope",
+    "mnemonic_family",
+    "operand_shape",
+    "negative_control",
+    "offset_stability",
+    "reviewer_witness"
+  ],
+  "trial": "RelocationConcordance"
+}

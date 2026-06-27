@@ -1,0 +1,16 @@
+{
+  "ablation_records_checked": 1536,
+  "baseline_minimum_error": 2846,
+  "finite_points_checked": 512,
+  "holdout_records_checked": 11840,
+  "independent_contract": "required evidence conjunction with blocker absence, implemented without calling the method oracle",
+  "method": "ByteLedger",
+  "ok": true,
+  "project": "ByteLedger",
+  "reproducibility": {
+    "host_wide_scan": false,
+    "network_required": false,
+    "seed": 91163
+  },
+  "trial": "RelocationConcordance"
+}

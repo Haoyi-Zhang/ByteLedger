@@ -1,0 +1,112 @@
+{
+  "project": "ByteLedger",
+  "schema_version": "byte-offset-ledger-v1",
+  "purpose": "Schema-conforming reviewer-visible row samples for the packaged byte-ledger evidence contract.",
+  "source": "Derived from project-local disassembler delta fixtures and checked against byte_offset_ledger_schema.json.",
+  "rows": [
+    {
+      "artifact_id": "agreement-text-churn-ret",
+      "disassembler": "gnu_objdump",
+      "section": ".text",
+      "offset": 0,
+      "byte_length": 1,
+      "byte_hex": "c3",
+      "mnemonic_family": "ret",
+      "operand_shape": "none",
+      "relocation_class": "none",
+      "transcript_digest": "fixture-sha256:agreement-ret-gnu",
+      "source_line": "0: c3 retq"
+    },
+    {
+      "artifact_id": "agreement-text-churn-ret",
+      "disassembler": "llvm_objdump",
+      "section": ".text",
+      "offset": 0,
+      "byte_length": 1,
+      "byte_hex": "c3",
+      "mnemonic_family": "ret",
+      "operand_shape": "none",
+      "relocation_class": "none",
+      "transcript_digest": "fixture-sha256:agreement-ret-llvm",
+      "source_line": "0: c3 ret"
+    },
+    {
+      "artifact_id": "witness-relocation-class-call",
+      "disassembler": "gnu_objdump",
+      "section": ".text",
+      "offset": 16,
+      "byte_length": 5,
+      "byte_hex": "e800000000",
+      "mnemonic_family": "call",
+      "operand_shape": "pc_relative_symbol",
+      "relocation_class": "R_X86_64_PLT32",
+      "transcript_digest": "fixture-sha256:reloc-call-gnu",
+      "source_line": "10: e8 00 00 00 00 callq 0x0 ; R_X86_64_PLT32"
+    },
+    {
+      "artifact_id": "witness-relocation-class-call",
+      "disassembler": "llvm_objdump",
+      "section": ".text",
+      "offset": 16,
+      "byte_length": 5,
+      "byte_hex": "e800000000",
+      "mnemonic_family": "call",
+      "operand_shape": "pc_relative_symbol",
+      "relocation_class": "none",
+      "transcript_digest": "fixture-sha256:reloc-call-llvm",
+      "source_line": "10: e8 00 00 00 00 call 0x0"
+    },
+    {
+      "artifact_id": "witness-mnemonic-family-branch",
+      "disassembler": "gnu_objdump",
+      "section": ".text",
+      "offset": 32,
+      "byte_length": 2,
+      "byte_hex": "7405",
+      "mnemonic_family": "conditional_branch",
+      "operand_shape": "pc_relative_imm8",
+      "relocation_class": "none",
+      "transcript_digest": "fixture-sha256:branch-gnu",
+      "source_line": "20: 74 05 je 0x39"
+    },
+    {
+      "artifact_id": "witness-mnemonic-family-branch",
+      "disassembler": "llvm_objdump",
+      "section": ".text",
+      "offset": 32,
+      "byte_length": 2,
+      "byte_hex": "7405",
+      "mnemonic_family": "conditional_branch",
+      "operand_shape": "pc_relative_imm8",
+      "relocation_class": "none",
+      "transcript_digest": "fixture-sha256:branch-llvm",
+      "source_line": "20: 74 05 jz 0x39"
+    },
+    {
+      "artifact_id": "witness-byte-interval-shift",
+      "disassembler": "gnu_objdump",
+      "section": ".text",
+      "offset": 48,
+      "byte_length": 7,
+      "byte_hex": "488b0500000000",
+      "mnemonic_family": "mov",
+      "operand_shape": "rip_relative_load",
+      "relocation_class": "R_X86_64_PC32",
+      "transcript_digest": "fixture-sha256:rip-load-gnu",
+      "source_line": "30: 48 8b 05 00 00 00 00 mov 0x0(%rip),%rax ; R_X86_64_PC32"
+    },
+    {
+      "artifact_id": "witness-byte-interval-shift",
+      "disassembler": "llvm_objdump",
+      "section": ".text",
+      "offset": 49,
+      "byte_length": 6,
+      "byte_hex": "8b0500000000",
+      "mnemonic_family": "mov",
+      "operand_shape": "rip_relative_load",
+      "relocation_class": "R_X86_64_PC32",
+      "transcript_digest": "fixture-sha256:rip-load-llvm",
+      "source_line": "31: 8b 05 00 00 00 00 movl 0x0(%rip),%eax ; R_X86_64_PC32"
+    }
+  ]
+}

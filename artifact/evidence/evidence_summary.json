@@ -1,0 +1,20 @@
+{
+  "project": "ByteLedger",
+  "method": "ByteLedger",
+  "claim": "relocation-aware byte-window evidence",
+  "summary": {
+    "total_cases": 384,
+    "generated_objects": 384,
+    "installed_binaries": 0,
+    "agreements": 30,
+    "witnesses": 354,
+    "raw_text_diffs": 384,
+    "relocation_checked_cases": 140,
+    "interval_mismatches": 0,
+    "mnemonic_mismatches": 0,
+    "relocation_mismatches": 140,
+    "stored_witness_dirs": 163
+  },
+  "default_offline": true,
+  "host_wide_scan": false
+}
